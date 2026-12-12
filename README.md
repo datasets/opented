@@ -1,5 +1,7 @@
 <a className="gh-badge" href="https://datahub.io/core/opented"><img src="https://badgen.net/badge/icon/View%20on%20datahub.io/orange?icon=https://datahub.io/datahub-cube-badge-icon.svg&label&scale=1.25" alt="badge" /></a>
 
+**This repository holds no data: its source is gone.** OpenTED's database at opented.org no longer exists, so the scripts below cannot run. For EU public tenders use the EU's own [TED open data](https://data.europa.eu/data/datasets/ted-csv) (yearly CSV exports of contract notices and awards). The scheduled refresh is switched off; the code is kept for reference.
+
 Processing code and information related to OpenTED (Tenders Electronic Daily).
 
 ## Data Processing Pipeline
