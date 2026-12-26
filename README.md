@@ -1,11 +1,11 @@
 ---
 title: "OpenTED: EU Public Tenders (No Data: Source Gone)"
-description: "Holds no data: OpenTED's database at opented.org no longer exists. For EU public tenders, use the EU's own TED open data, which publishes yearly CSV exports of contract notices and awards. The old processing scripts are kept for reference."
+description: "Holds no data: OpenTED's database at opented.org no longer exists. For EU public tenders, use the EU's own TED open data, which has CSV files of contract notices and awards from 2006 to 2023 and a query service for later years. The old processing scripts are kept for reference."
 ---
 
 <a className="gh-badge" href="https://datahub.io/core/opented"><img src="https://badgen.net/badge/icon/View%20on%20datahub.io/orange?icon=https://datahub.io/datahub-cube-badge-icon.svg&label&scale=1.25" alt="badge" /></a>
 
-**This repository holds no data: its source is gone.** OpenTED's database at opented.org no longer exists, so the scripts below cannot run. For EU public tenders use the EU's own [TED open data](https://data.europa.eu/data/datasets/ted-csv) (yearly CSV exports of contract notices and awards). The scheduled refresh is switched off; the code is kept for reference.
+**This repository holds no data: its source is gone.** OpenTED's database at opented.org no longer exists, so the scripts below cannot run. For EU public tenders use the EU's own [TED open data](https://data.europa.eu/data/datasets/ted-csv) (CSV files of contract notices and awards from 2006 to 2023; for later years use the [TED Open Data Service](https://data.ted.europa.eu/)). The scheduled refresh is switched off; the code is kept for reference.
 
 Processing code and information related to OpenTED (Tenders Electronic Daily).
 
